@@ -16,6 +16,11 @@ I'm a data and business analyst who looks beyond the numbers to the decisions be
 
 - [**Mitchy Sales and Profit Performance Dashboard:**](https://github.com/YOUR-USERNAME/project-two) . A Power BI dashboard analysing sales and profit by region, category, product, gender and customer sentiment. It shows about ₦2M in sales and ₦281K in profit, with Lagos leading sales (₦0.51M) and Electronics generating the most profit (₦144K).
 
+- [**Student Performance Database Analysis:**](practice dataset) | SQL | MySQL Workbench
+Built a relational database covering students, instructors, courses, enrolments and grades.
+Wrote SQL queries using joins, aggregate functions, filtering and sorting to link students to courses and instructors to their subjects.
+Analysed student scores to identify high performers (above 80), compare average scores by course and rank instructors by student results. Using sql
+
 ## Tools
 
 Excel · Power BI · SQL · Google sheet . Claude
