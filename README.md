@@ -4,7 +4,7 @@
 
 *I turn raw data into meaningful and actionable data to help solve business problems.*
 
-[linkedin.com/in/](prosper-nwaeze-561273406) · [Portfolio Website](https://YOUR-WEBSITE.com) · [Email](mailto:YOUR-EMAIL@example.com)
+[linkedin](prosper-nwaeze-561273406) · [Portfolio Website](https://YOUR-WEBSITE.com) · [Email](mailto:YOUR-EMAIL@example.com)
 
 ## About Me
 
