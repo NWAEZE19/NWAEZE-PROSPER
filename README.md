@@ -1,6 +1,6 @@
 # Hi, I'm Prosper 👋
 
-### Your Data Analyst | Business Analyst
+### Data Analyst | Business Analyst
 
 *I turn raw data into meaningful and actionable data to help solve business problems.*
 
